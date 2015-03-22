@@ -11,7 +11,7 @@ When someone starts spamming in chat or of any sort (e.g Auction, /msg, chat) Yo
 
 ### Staff Disrespect
 
-Meaning: Do not harrass, mock, abuse, attempt to make fun off a Staff Member.
+Meaning: Do not harrass, mock, abuse, attempt to make fun of a Staff Member.
 
 **Punishment**
 
