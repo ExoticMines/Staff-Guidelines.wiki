@@ -2,7 +2,7 @@
 
 ### Spamming
 
-When someone starts spamming in chat or of any sort (e.g Auction, /msg, chat) You will first warn them. If they do not obey your warning, you will mute them for 10 minutes.
+When someone starts spamming in chat or of any sort (e.g Auction, /msg, chat) You will first warn them. If they do not obey your warning, you will mute them for 15 minutes.
 
 **Offense:**
 * First Offense: Formal Warning
