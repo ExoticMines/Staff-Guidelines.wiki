@@ -28,8 +28,9 @@ Ex: /ban XxDeathMatch24xX Advertising.
 `/chc l` or `/chatcontrol lock`
 
 
-Socialspy is used for checking to see is someone is spamming another player in /msg or giving an IP.                          
-It shows the message in chat.                                              
+**Socialspy** is used for checking to see is someone is spamming another player in /msg or giving an IP.                          
+It shows the message in chat.
+`/Socialspy` on or `/Socialspy off `                                             
 Ex: ![](http://i.gyazo.com/3aad93dd0a7e6ff0c49fcd69eca91ed2.png)
 
 
