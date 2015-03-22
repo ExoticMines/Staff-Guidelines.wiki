@@ -17,7 +17,7 @@ Meaning: Do not harrass, mock, abuse, attempt to make fun off a Staff Member.
 
 * A 30 minute mute.
 
-As a staff member, I do not want you to get offended a things that are so little, and just let it slide. Either tell them to stop, or ignore them. I do not want you to be muting players for a small insult. Ex: "You're bad"
+As a staff member, I do not want you to get offended at things that are so little, and just let it slide. Either tell them to stop, or ignore them. I do not want you to be muting players for a small insult. Ex: "You're bad"
 
 ### Advertising
 
