@@ -32,7 +32,7 @@ Ex: "Join my server! (IP)"
 ### Hacking
 
 Hopefully, when you got accepted you knew what the term hacking meant.
-this is when you are using a third  party modification to the game/client which has not been approved by ExoticMines, such as Nodus or any type of client. Some mods can even be considered a hack client.
+This is when you are using a third  party modification to the game/client which has not been approved by ExoticMines, such as Nodus or any type of client. Some mods can even be considered a hack client.
 
 **Punishment**
 
