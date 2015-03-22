@@ -60,8 +60,8 @@ Here in ExoticMines, we do not allow players to be racist towards other's religi
 
 ###Ddos/Dox threat
 
-Ddos: Distributed Denial of Service Attack 
-Dox: search for and publish private or identifying information about (a particular individual) on the Internet, typically with malicious intent.
+Ddos: Distributed Denial of Service Attack                                                                 
+Dox: search for and publish private or identifying information about (a particular individual) on the Internet, typically with malicious intent.                                                                                       
 
 If someone threatens to ddos/dox a player, it's obvious what's going to happen.
 
