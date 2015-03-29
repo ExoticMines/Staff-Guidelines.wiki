@@ -1,6 +1,6 @@
 # Helper Commands
 
-**Kick** is used for kicking someone is they are blocking something or constantly spamming.                              
+**Kick** is used for kicking someone if they are blocking something or constantly spamming.                              
  `/kick (player) (reason)`                            
 Ex: /kick XxDeathMatch24xX Too OP
 
@@ -19,7 +19,7 @@ Ex: /mute Doct0rDrake 30h Being Bad.
 Ex: /ban XxDeathMatch24xX Advertising.                                            
 
 **Vanish** is to you are moderating a player to either see if he's a breaking a rule or not.                           
-`/vanish` or `/v`
+`/vanish` or `/ev`
 
 **Clearing** chat is when a player advertising a server.                                                  
 `/chc c` or `/chatcontrol clear`
