@@ -18,7 +18,7 @@ Ex: /mute Doct0rDrake 30h Being Bad.
 `/ban (player) (reason)`                                                
 Ex: /ban XxDeathMatch24xX Advertising.                                            
 
-**Clearing** chat is when a player advertising a server.                                                  
+**Clearing** chat is when a player is advertising a server.                                                  
 `/chc c` or `/chatcontrol clear`
 
 **Socialspy** is used for checking to see is someone is spamming another player in /msg or giving an IP.                          
@@ -34,7 +34,7 @@ Ex: ![](http://i.gyazo.com/3aad93dd0a7e6ff0c49fcd69eca91ed2.png)
 **Fly is used to spectate players only.**                                                            
 `/fly`
 
-**Locking** chat is when there is constant spamming in chat.                                                  
+**Locking** chat is when there is constant spamming in chat or for an important announcement.                                                  
 `/chc l` or `/chatcontrol lock`
 
 **Vanish** is for moderating a player to either see if he's a breaking a rule or not.                           
