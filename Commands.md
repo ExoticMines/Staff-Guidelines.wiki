@@ -37,6 +37,6 @@ Ex: ![](http://i.gyazo.com/3aad93dd0a7e6ff0c49fcd69eca91ed2.png)
 **Locking** chat is when there is constant spamming in chat.                                                  
 `/chc l` or `/chatcontrol lock`
 
-**Vanish** is to you are moderating a player to either see if he's a breaking a rule or not.                           
+**Vanish** is for moderating a player to either see if he's a breaking a rule or not.                           
 `/vanish` or `/ev`
 
