@@ -7,7 +7,7 @@ When someone starts spamming in chat or of any sort (e.g Auction, /msg, chat) Yo
 **Offense:**
 * First Offense: Formal Warning
 * Second Offense: Mute for 15 minutes
-* Third Offense: 30 Minutes ***
+* Third Offense: 30 Minute mute ***
 
 ### Staff Disrespect
 
@@ -56,14 +56,14 @@ Here in ExoticMines, we do not allow players to be racist towards other's religi
 * First offense: 5 minute mute
 * Second offense: 30 minute mute
 * third offense: 1 hour mute
-* forth offense: 1 day mute
+* forth offense: 1 day mute ***
 
 ###Ddos/Dox threat
 
 Ddos: Distributed Denial of Service Attack                                                                 
 Dox: search for and publish private or identifying information about (a particular individual) on the Internet, typically with malicious intent.                                                                                       
 
-If someone threatens to ddos/dox a player, it's obvious what's going to happen.
+If someone threatens to ddos/dox a player, it's obvious what is going to happen.
 
 **Punishment**
 
